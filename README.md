@@ -10,22 +10,36 @@
 
 ## 目录
 
-| 章   | 主题                                                | 笔记                                                                                                      |
-| --- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| 4   | 进程抽象 The Abstraction: The Process                 | [process.md](4-Processes/process.md)                                                                    |
-| 5   | 进程API Interlude: Process API                      | [ProcessesAPI.md](5-ProcessesAPI/ProcessesAPI.md)                                                       |
-| 6   | 受限直接执行 Mechanism: Limited Direct Execution        | [Direct-Execution.md](6-Direct-Execution/Direct-Execution.md)                                           |
-| 7   | CPU调度引入 Scheduling: Introduction                  | [CPU-Scheduling.md](7-CPU-Scheduling/CPU-Scheduling.md)                                                 |
-| 8   | MLFQ算法 Scheduling: The Multi-Level Feedback Queue | [Multi-level-Feedback.md](./8-Multi-level-Feedback/Multi-level-Feedback.md)                             |
-| 9   | 份额分配调度 Scheduling: Proportional Share             | [Lottrty-Scheduling.md](./9-Lottrty-Scheduling/Lottrty-Scheduling.md)                                   |
-| 13  | 地址空间 The Abstraction: Address Spaces              | [Address-Spaces.md](13-Address-Spaces/Address-Spaces.md)                                                |
-| 14  | 内存API Interlude: Memory API                       | [Memory-API.md](14-Memory-API/Memory-API.md)                                                            |
-| 15  | 地址转换 Mechanism: Address Translation               | [Address-Translation.md](./15-Address-Translation/Address-Translation.md)                               |
-| 16  | 分段 Segmentation                                   | [Segmentation.md](./16-Segmentation/Segmentation.md)                                                    |
-| 18  | 分页引入 Paging: Introduction                         | [Introduction-to-Paging.md](./18-Introduction-to-Paging/Introduction-to-Paging.md)                      |
-| 19  | 快速转换 (TLB) Paging: Faster Translations (TLBs)     | [Translation-Lookaside-Buffers.md](./19-Translation-Lookaside-Buffers/Translation-Lookaside-Buffers.md) |
-| 20  | 更小的页表 Paging: Smaller Tables                      | [Advanced-Page-Tables.md](./20-Advanced-Page-Tables/Advanced-Page-Tables.md)                            |
-| 21  | 交换机制 Beyond Physical Memory: Mechanisms           | [Swapping-Mechanisms.md](./21-Swapping-Mechanisms/Swapping-Mechanisms.md)                               |
+**第一部分：CPU 虚拟化**
+
+| 章   | 主题                                                | 笔记                                                                                             |
+| --- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| 4   | 进程抽象 The Abstraction: The Process                 | [process.md](./CPU-Virtualization/4-Processes/process.md)                                      |
+| 5   | 进程API Interlude: Process API                      | [ProcessesAPI.md](./CPU-Virtualization/5-ProcessesAPI/ProcessesAPI.md)                         |
+| 6   | 受限直接执行 Mechanism: Limited Direct Execution        | [Direct-Execution.md](./CPU-Virtualization/6-Direct-Execution/Direct-Execution.md)             |
+| 7   | CPU调度引入 Scheduling: Introduction                  | [CPU-Scheduling.md](./CPU-Virtualization/7-CPU-Scheduling/CPU-Scheduling.md)                   |
+| 8   | MLFQ算法 Scheduling: The Multi-Level Feedback Queue | [Multi-level-Feedback.md](./CPU-Virtualization/8-Multi-level-Feedback/Multi-level-Feedback.md) |
+| 9   | 份额分配调度 Scheduling: Proportional Share             | [Lottrty-Scheduling.md](./CPU-Virtualization/9-Lottrty-Scheduling/Lottrty-Scheduling.md)       |
+
+**第二部分：内存虚拟化**
+
+| 章   | 主题                                            | 笔记                                                                                                                            |
+| --- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| 13  | 地址空间 The Abstraction: Address Spaces          | [Address-Spaces.md](./Memory-Virsualization/13-Address-Spaces/Address-Spaces.md)                                              |
+| 14  | 内存API Interlude: Memory API                   | [Memory-API.md](./Memory-Virsualization/14-Memory-API/Memory-API.md)                                                          |
+| 15  | 地址转换 Mechanism: Address Translation           | [Address-Translation.md](./Memory-Virsualization/15-Address-Translation/Address-Translation.md)                               |
+| 16  | 分段 Segmentation                               | [Segmentation.md](./Memory-Virsualization/16-Segmentation/Segmentation.md)                                                    |
+| 18  | 分页引入 Paging: Introduction                     | [Introduction-to-Paging.md](./Memory-Virsualization/18-Introduction-to-Paging/Introduction-to-Paging.md)                      |
+| 19  | 快速转换 (TLB) Paging: Faster Translations (TLBs) | [Translation-Lookaside-Buffers.md](./Memory-Virsualization/19-Translation-Lookaside-Buffers/Translation-Lookaside-Buffers.md) |
+| 20  | 更小的页表 Paging: Smaller Tables                  | [Advanced-Page-Tables.md](./Memory-Virsualization/20-Advanced-Page-Tables/Advanced-Page-Tables.md)                            |
+| 21  | 交换机制 Beyond Physical Memory: Mechanisms       | [Swapping-Mechanisms.md](./Memory-Virsualization/21-Swapping-Mechanisms/Swapping-Mechanisms.md)                               |
+
+**第三部分：并发**
+
+| 章   | 主题                                 | 笔记                                                                                                |
+| --- | ---------------------------------- | ------------------------------------------------------------------------------------------------- |
+| 26  | 并发与线程 Concurrency: An Introduction | [Concurrency-and-Threads.md](./Concurrency/26-Concurrency-and-Threads/Concurrency-and-Threads.md) |
+| 27  | 线程API Interlude: Thread API        | [Thread-API.md](./Concurrency/27-Thread-API/Thread-API.md) 🚧                                     |
 
 🚧 表示这篇还没写完，会在原文件上接着补，不另开新文件。
 
