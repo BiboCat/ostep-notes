@@ -39,7 +39,8 @@
 | 章   | 主题                                 | 笔记                                                                                                |
 | --- | ---------------------------------- | ------------------------------------------------------------------------------------------------- |
 | 26  | 并发与线程 Concurrency: An Introduction | [Concurrency-and-Threads.md](./Concurrency/26-Concurrency-and-Threads/Concurrency-and-Threads.md) |
-| 27  | 线程API Interlude: Thread API        | [Thread-API.md](./Concurrency/27-Thread-API/Thread-API.md) 🚧                                     |
+| 27  | 线程API Interlude: Thread API        | [Thread-API.md](./Concurrency/27-Thread-API/Thread-API.md)                                        |
+| 28  | 锁 Locks                            | [Locks.md](./Concurrency/28-Locks/Locks.md) 🚧                                                    |
 
 🚧 表示这篇还没写完，会在原文件上接着补，不另开新文件。
 
