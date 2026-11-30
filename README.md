@@ -41,7 +41,7 @@
 | 26  | 并发与线程 Concurrency: An Introduction | [Concurrency-and-Threads.md](./Concurrency/26-Concurrency-and-Threads/Concurrency-and-Threads.md) |
 | 27  | 线程API Interlude: Thread API        | [Thread-API.md](./Concurrency/27-Thread-API/Thread-API.md)                                        |
 | 28  | 锁 Locks                            | [Locks.md](./Concurrency/28-Locks/Locks.md)                                                       |
-| 30  | 条件变量 Condition Variables           | [Condition-Variables.md](./Concurrency/30-Condition-Variables/Condition-Variables.md) 🚧          |
+| 30  | 条件变量 Condition Variables           | [Condition-Variables.md](./Concurrency/30-Condition-Variables/Condition-Variables.md)             |
 
 🚧 表示这篇还没写完，会在原文件上接着补，不另开新文件。
 
